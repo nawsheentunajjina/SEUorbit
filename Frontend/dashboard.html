@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | SEUorbit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="dash-body">
+
+<div class="dash-frame">
+
+    <!-- ===== sidebar ===== -->
+    <aside class="dash-side">
+        <a href="index.html" class="dash-logo">SEUorbit</a>
+
+        <div class="dash-profile">
+            <div class="dash-avatar">N</div>
+            <div>
+                <strong>Nush</strong>
+                <span class="dash-role">Student</span>
+            </div>
+        </div>
+
+        <ul class="dash-menu">
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="spaces.html">Spaces</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="rentmate.html">RentMate</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="alumni.html">Alumni</a></li>
+            <li><a href="inbox.html">Messages</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+
+        <a href="logout.html" class="dash-out">Log out &rarr;</a>
+    </aside>
+
+    <!-- ===== main ===== -->
+    <main class="dash-main">
+
+        <div class="dash-top">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back, Nush. Here is what is happening in your orbit.</p>
+            </div>
+            <div class="dash-tools">
+                <input type="text" class="dash-search" placeholder="Search here">
+                <a href="inbox.html">Messages <span class="dash-count">2</span></a>
+            </div>
+        </div>
+
+        <!-- 01: next 7 days -->
+        <div class="dash-card">
+            <div class="week-row">
+
+                <div class="week-left">
+                    <h2><span>01.</span> Next 7 days</h2>
+                    <p class="meta">27 Dec to 02 Jan</p>
+                    <p class="total-label">Spaces joined</p>
+                    <p class="total-num">4</p>
+                    <a href="spaces.html" class="more-btn">more info &rarr;</a>
+                </div>
+
+                <div class="week-ribbons">
+                    <div class="ribbons">
+
+                        <div class="day">
+                            <div class="ribbon"><strong>27</strong><small>Lab 4 due</small></div>
+                            <div class="day-line"></div>
+                            <h4>Sunday</h4>
+                            <p>CSE 321 lab report</p>
+                        </div>
+
+                        <div class="day">
+                            <div class="ribbon"><strong>28</strong><small>Contest</small></div>
+                            <div class="day-line"></div>
+                            <h4>Monday</h4>
+                            <p>Programming contest</p>
+                        </div>
+
+                        <div class="day">
+                            <div class="ribbon"><strong>29</strong><small>Quiz</small></div>
+                            <div class="day-line"></div>
+                            <h4>Tuesday</h4>
+                            <p>CSE 305 class quiz</p>
+                        </div>
+
+                        <div class="day">
+                            <div class="ribbon"><strong>30</strong><small>Notice</small></div>
+                            <div class="day-line"></div>
+                            <h4>Wednesday</h4>
+                            <p>Bus Route 7 change</p>
+                        </div>
+
+                        <div class="day">
+                            <div class="ribbon"><strong>31</strong><small>Upload</small></div>
+                            <div class="day-line"></div>
+                            <h4>Thursday</h4>
+                            <p>Share your mid questions</p>
+                        </div>
+
+                        <div class="day">
+                            <div class="ribbon"><strong>01</strong><small>Free</small></div>
+                            <div class="day-line"></div>
+                            <h4>Friday</h4>
+                            <p>Nothing planned</p>
+                        </div>
+
+                        <div class="day">
+                            <div class="ribbon"><strong>02</strong><small>Club</small></div>
+                            <div class="day-line"></div>
+                            <h4>Saturday</h4>
+                            <p>Robotics Club meeting</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="dash-two">
+
+            <!-- 02: weekly activity -->
+            <div class="dash-card">
+                <h2><span>02.</span> Weekly activity</h2>
+                <p class="meta">Posts and downloads in the last 7 days</p>
+
+                <svg class="graph" viewBox="0 0 400 160" role="img" aria-label="Weekly activity graph">
+                    <line x1="0" y1="30" x2="400" y2="30" stroke="#eadcef"/>
+                    <line x1="0" y1="70" x2="400" y2="70" stroke="#eadcef"/>
+                    <line x1="0" y1="110" x2="400" y2="110" stroke="#eadcef"/>
+                    <path d="M0,110 C40,90 70,130 110,100 C150,70 190,120 230,95 C270,70 310,110 350,90 L400,100 L400,150 L0,150 Z" fill="#5a0060" fill-opacity="0.85"/>
+                    <path d="M0,110 C40,90 70,130 110,100 C150,70 190,120 230,95 C270,70 310,110 350,90 L400,100" fill="none" stroke="#d9145a" stroke-width="3"/>
+                    <circle cx="110" cy="100" r="5" fill="#d9145a"/>
+                    <circle cx="230" cy="95" r="5" fill="#d9145a"/>
+                    <circle cx="350" cy="90" r="5" fill="#d9145a"/>
+                </svg>
+                <div class="graph-days">
+                    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                </div>
+            </div>
+
+            <!-- 03: activity split -->
+            <div class="dash-card">
+                <h2><span>03.</span> Activity split</h2>
+                <p class="meta">What you did this week</p>
+
+                <div class="donut-row">
+                    <div class="donut">
+                        <div class="donut-hole">
+                            <strong>46%</strong>
+                            posts
+                        </div>
+                    </div>
+                    <div>
+                        <div class="legend-row">
+                            <div class="legend-pill" style="background-color:#d9145a"></div>
+                            <div><span>Posts</span><strong>12</strong></div>
+                        </div>
+                        <div class="legend-row">
+                            <div class="legend-pill" style="background-color:#5a0060"></div>
+                            <div><span>Downloads</span><strong>9</strong></div>
+                        </div>
+                        <div class="legend-row">
+                            <div class="legend-pill" style="background-color:#fbdbe5"></div>
+                            <div><span>Event RSVPs</span><strong>5</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+</body>
+</html>
