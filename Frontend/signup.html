@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | SEUorbit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="lg-page">
+
+    <a href="index.html" class="lg-logo">SEUorbit</a>
+
+    <div class="lg-card">
+
+        <!-- form on the left -->
+        <div class="lg-form">
+            <h1>Registration</h1>
+            <p class="lg-sub">Create your SEUorbit account.</p>
+
+            <form action="login.html">
+                <div class="lg-field">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="lg-field">
+                    <label for="email">SEU email</label>
+                    <input type="email" id="email" name="email" placeholder="yourname@seu.edu.bd" required>
+                </div>
+                <div class="lg-two">
+                    <div class="lg-field">
+                        <label for="studentid">Student ID</label>
+                        <input type="text" id="studentid" name="studentid" placeholder="Your ID" required>
+                    </div>
+                    <div class="lg-field">
+                        <label for="role">I am a</label>
+                        <select id="role" name="role">
+                            <option value="student">Student</option>
+                            <option value="alumni">Alumni</option>
+                        </select>
+                    </div>
+                </div>
+                <span class="lg-hint" style="margin: -8px 0 14px">Alumni accounts need admin approval.</span>
+                <div class="lg-two">
+                    <div class="lg-field">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="8+ characters" required>
+                    </div>
+                    <div class="lg-field">
+                        <label for="confirm">Confirm password</label>
+                        <input type="password" id="confirm" name="confirm" placeholder="Type again" required>
+                    </div>
+                </div>
+                <button type="submit" class="lg-btn">Register</button>
+            </form>
+        </div>
+
+        <!-- colour panel on the right -->
+        <div class="lg-panel lg-panel-right">
+            <h2>Welcome Back!</h2>
+            <p>Already have an account?</p>
+            <a href="login.html">Sign in</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
